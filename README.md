@@ -2,6 +2,9 @@
 
 ## Project Overview
 This project focuses on analyzing Amazon Prime Video content using Power BI. The dashboard provides insights into movies, TV shows, genres, directors, content ratings and release trends.
+## Dashboard Preview
+
+![Prime Video Dashboard](prime-video-dashboard.png)
 
 ## Tools Used
 - Power BI
